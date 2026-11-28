@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Empire Conquest buildings</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <p class="eyebrow">India · Chola and Pandya</p>
+        <h1>Seventeen buildings</h1>
+      </div>
+      <p class="gallery-link"><a href="./index.html">Back to the court</a></p>
+    </header>
+    <ol class="legend" id="legend"></ol>
+    <canvas id="gallery"></canvas>
+    <script type="module">
+      import { india } from './src/cultures/india/index.js';
+      import { mountGallery } from './src/render/gallery.js';
+      const legend = document.querySelector('#legend');
+      india.tiers.forEach((tier) => {
+        const item = document.createElement('li');
+        item.textContent = `${tier.tier} ${tier.name}`;
+        legend.append(item);
+      });
+      const canvas = document.querySelector('#gallery');
+      if (canvas.getContext('webgl2') || canvas.getContext('webgl')) mountGallery(canvas);
+    </script>
+  </body>
+</html>

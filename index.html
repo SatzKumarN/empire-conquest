@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Empire Conquest</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <p class="eyebrow">Culture <span id="culture">India</span></p>
+        <h1>Empire Conquest</h1>
+      </div>
+      <div class="scores">
+        <p>Score <strong id="score">0</strong></p>
+        <p>Best <strong id="best">0</strong></p>
+      </div>
+    </header>
+    <p id="hint">Slide matching buildings together.</p>
+    <p id="banner" hidden></p>
+    <p id="status"></p>
+    <div class="layout">
+      <canvas id="view"></canvas>
+      <aside>
+        <p id="highest"></p>
+        <ol id="track"></ol>
+        <div class="actions">
+          <button id="undo" type="button">Undo</button>
+          <button id="restart" type="button">Restart</button>
+        </div>
+        <p id="cultures" hidden>More cultures will appear here.</p>
+        <p class="gallery-link"><a href="./gallery.html">All 17 buildings</a></p>
+      </aside>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
